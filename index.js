@@ -80,9 +80,6 @@ function drawField(ctx, label, value, y) {
   ctx.font = 'bold 34px sans-serif';
   ctx.fillText(label, 150, y + 34);
 
-  ctx.font = '30px sans-serif';
-  ctx.fillText('└', 100, y + 82);
-
   const text = String(value || '-');
   ctx.font = '27px sans-serif';
 
@@ -103,6 +100,7 @@ function drawField(ctx, label, value, y) {
   ctx.fillStyle = '#333333';
   ctx.fillText(text, 160, y + 82);
 }
+
 
 async function createProfileCard(user, data) {
   const canvas = createCanvas(1080, 620);
@@ -157,9 +155,10 @@ async function createProfileCard(user, data) {
   ctx.restore();
 
   // ข้อมูล 3 รายการเท่านั้น
-  drawField(ctx, 'ชื่อเล่น:', data.nickname, 180);
-  drawField(ctx, 'อายุ:', data.age, 290);
-  drawField(ctx, 'ไอดีเกม:', data.gameId, 400);
+drawField(ctx, 'Nickname:', data.nickname, 180);
+drawField(ctx, 'Age:', data.age, 290);
+drawField(ctx, 'Game ID:', data.gameId, 400);
+
 
   // ID และวันที่สร้าง
   const date = new Intl.DateTimeFormat('th-TH', {
