@@ -1,0 +1,13 @@
+
+{
+  "name": "pastel-profile-bot",
+  "version": "1.0.0",
+  "description": "Discord Profile Card Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
